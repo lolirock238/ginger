@@ -1,0 +1,43 @@
+{
+  "orders": [
+    {
+      "orderId": "ORD-001",
+      "customerName": "John Mwangi",
+      "phone": "+254712345678",
+      "sacks": 10,
+      "weight": "50kg",
+      "deliveryDate": "2025-09-25",
+      "deliveryTime": "10:30",
+      "address": "Kariobangi South, Nairobi",
+      "notes": "Please call 30 mins before delivery.",
+      "createdAt": "2025-09-23",
+      "status": "pending"
+    },
+    {
+      "orderId": "ORD-002",
+      "customerName": "Amina Yusuf",
+      "phone": "+254711222333",
+      "sacks": 5,
+      "weight": "100kg",
+      "deliveryDate": "2025-09-26",
+      "deliveryTime": "14:00",
+      "address": "Mombasa Road, Nairobi",
+      "notes": "",
+      "createdAt": "2025-09-23",
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-003",
+      "customerName": "Peter Otieno",
+      "phone": "+254700555888",
+      "sacks": 20,
+      "weight": "50kg",
+      "deliveryDate": "2025-09-27",
+      "deliveryTime": "09:00",
+      "address": "Kisumu Central Market",
+      "notes": "Urgent delivery.",
+      "createdAt": "2025-09-23",
+      "status": "delivered"
+    }
+  ]
+}
