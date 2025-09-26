@@ -33,4 +33,3 @@ git clone https://github.com/lolirock238/ginger
 cd coleali-ginger-hub
 json-server --watch db.json --port 3000
 
-git 

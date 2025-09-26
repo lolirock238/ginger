@@ -80,7 +80,7 @@ form.addEventListener("submit", e => {
     notes: notes.value,
     review: "Great quality ginger!" 
   };
-
+//sends a new order from frontend to backend.
   fetch("http://localhost:3000/orders", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
