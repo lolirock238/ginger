@@ -63,6 +63,18 @@
       "notes": "Customer prefers M-Pesa payment.",
       "review": "Great quality ginger!",
       "status": "confirmed"
+    },
+    {
+      "customerName": "Irene njenga",
+      "phone": "0722988103",
+      "sacks": 4,
+      "weight": "50kg",
+      "deliveryDate": "2025-09-17",
+      "deliveryTime": "2025-09-24T02:56",
+      "address": "kiambu",
+      "notes": "",
+      "review": "Great quality ginger!",
+      "id": 6
     }
   ]
 }
