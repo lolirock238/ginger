@@ -1,20 +1,19 @@
 {
   "orders": [
     {
-      "orderId": "ORD-001",
-      "customerName": "John Mwangi",
-      "phone": "+254712345678",
-      "sacks": 10,
-      "weight": "50kg",
-      "deliveryDate": "2025-09-25",
-      "deliveryTime": "10:30",
-      "address": "Kariobangi South, Nairobi",
-      "notes": "Please call 30 mins before delivery.",
-      "createdAt": "2025-09-23",
-      "status": "pending"
+      "id": 1,
+      "customerName": "Alice",
+      "phone": "0712345678",
+      "sacks": 3,
+      "weight": "10kg",
+      "deliveryDate": "2025-09-26",
+      "deliveryTime": "2025-09-26T10:00",
+      "address": "Nairobi",
+      "notes": "Handle with care",
+      "review": "Great quality ginger!"
     },
     {
-      "orderId": "ORD-002",
+      "id": 2,
       "customerName": "Amina Yusuf",
       "phone": "+254711222333",
       "sacks": 5,
@@ -23,11 +22,11 @@
       "deliveryTime": "14:00",
       "address": "Mombasa Road, Nairobi",
       "notes": "",
-      "createdAt": "2025-09-23",
+      "review": "Great quality ginger!",
       "status": "confirmed"
     },
     {
-      "orderId": "ORD-003",
+      "id": 3,
       "customerName": "Peter Otieno",
       "phone": "+254700555888",
       "sacks": 20,
@@ -36,8 +35,34 @@
       "deliveryTime": "09:00",
       "address": "Kisumu Central Market",
       "notes": "Urgent delivery.",
-      "createdAt": "2025-09-23",
+      "review": "Great quality ginger!",
       "status": "delivered"
+    },
+    {
+      "id": 4,
+      "customerName": "Mary Wanjiku",
+      "phone": "+254799112233",
+      "sacks": 8,
+      "weight": "25kg",
+      "deliveryDate": "2025-09-28",
+      "deliveryTime": "11:15",
+      "address": "Thika Town, Kiambu",
+      "notes": "Deliver to the back entrance.",
+      "review": "Great quality ginger!",
+      "status": "pending"
+    },
+    {
+      "id": 5,
+      "customerName": "James Kamau",
+      "phone": "+254722987654",
+      "sacks": 15,
+      "weight": "90kg",
+      "deliveryDate": "2025-09-29",
+      "deliveryTime": "16:45",
+      "address": "Nakuru West, Nakuru",
+      "notes": "Customer prefers M-Pesa payment.",
+      "review": "Great quality ginger!",
+      "status": "confirmed"
     }
   ]
 }

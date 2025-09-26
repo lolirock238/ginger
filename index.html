@@ -1,11 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ColeAli Ginger Hub</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+  <header>
+    <h1>ColeAli Ginger Hub</h1>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="image">
+        <img src="images/pexels-pixabay-161556.jpg" alt="Sack of Ginger">
+      </div>
+      <div class="content">
+        <h2>Order Fresh Ginger</h2>
+        <p>ColeAli sells fresh ginger to vendors and supermarkets, wholesale or retail.</p>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h3>Place an Order</h3>
+      <form id="order-form">
+        <label for="customer-name">Full Name</label>
+        <input id="customer-name" name="customer-name" required>
+        
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" required>
+
+        <label for="sacks">Number of Sacks</label>
+        <input id="sacks" name="sacks" type="number" min="1" required>
+
+        <label for="weight">Sack Weight</label>
+        <select id="weight" name="weight" required>
+          <option value="" disabled selected hidden>Select weight</option>
+          <option value="10kg">10kg</option>
+          <option value="30kg">30kg</option>
+          <option value="50kg">50kg</option>
+          <option value="100kg">100kg</option>
+        </select>
+
+        <label for="date">Delivery Date</label>
+        <input id="date" type="date" required>
+
+        <label for="time">Delivery Time</label>
+        <input id="time" type="datetime-local" required>
+
+        <label for="address">Address</label>
+        <input id="address" required>
+
+        <label for="notes">Additional Notes</label>
+        <input id="notes">
+
+        <!-- Review input field -->
+        <label for="review">Review</label>
+        <input id="review" name="review" placeholder="Write a review (optional)">
+
+
+        <button type="submit">Submit Order</button>
+      </form>
+    </section>
+
+    <section class="orders-section">
+      <h3>Orders List</h3>
+      <ul id="orders-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
